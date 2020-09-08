@@ -1,0 +1,12 @@
+## General Info
+
+* VCR Cassettes are used to mock transactions for updating Salesforce
+* If you have a .env file setup for connecting to Salesforce, it will be used by VCR. Nothing extra is needed.
+
+## Creating or Updating a cassette
+
+* If you are updating a cassette, delete the existing cassette from `spec/cassettes`
+* Run the spec file of the test that is being updated as you normally would, but prefix the run command with `VCR_OPTS_RECORD=new_episodes`
+  * Example: `VCR_OPTS_RECORD=new_episodes bundle exec rspec spec/lib/push_opportunity_to_salesforce_spec.rb`
+* Verify the cassette by running the same test without the prefix
+  * Example: `bundle exec rspec spec/lib/push_opportunity_to_salesforce_spec.rb`

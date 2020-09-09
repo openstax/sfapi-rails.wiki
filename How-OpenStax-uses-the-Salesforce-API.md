@@ -4,9 +4,9 @@
 
 There are 2 sandboxes (test instances of our Salesforce data) and production.
 
- * Sandbox tutorqa
+ * tutorqa Sandbox
    * used for dev and qa environments
- * Sandbox staging
+ * staging Sandbox
    * used for staging environments
  * Production
    * the production instance of Salesforce 
@@ -16,7 +16,7 @@ There are 2 sandboxes (test instances of our Salesforce data) and production.
  * All applications use the same Salesforce user to access the API in all environments. 
  * The user's credentials are set in production and copied down to the sandboxes
  * **It is very important that the user's credentials are not checked into Github.** 
- * If that happens, it will cause a reset and all Rails applications will need to be redeployed. 
+ * If that happens, it will cause a reset of the credentials and all Rails applications will need to be redeployed. It is not the end of the world, but can be time consuming.
 
 ### Accessing the API
 

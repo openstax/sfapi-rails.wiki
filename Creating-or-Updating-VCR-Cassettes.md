@@ -10,3 +10,4 @@
   * Example: `VCR_OPTS_RECORD=new_episodes bundle exec rspec spec/lib/push_opportunity_to_salesforce_spec.rb`
 * Verify the cassette by running the same test without the prefix
   * Example: `bundle exec rspec spec/lib/push_opportunity_to_salesforce_spec.rb`
+* **Be sure to check that the sf_setup.yml file does not contain your Salesforce Credentials before uploading to Github**

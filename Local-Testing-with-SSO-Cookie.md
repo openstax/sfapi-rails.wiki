@@ -13,5 +13,10 @@ SFAPI uses the Accounts SSO cookie to verify the requesting user is logged in wh
   * Connect to accounts database - `\c ox_accounts_dev`
   * Add the contact id to the user - `update users set salesforce_contact_id = '003U000001i...' where id = 1;`
 * Log into local Accounts
+* In the SFAPI code, edit the `config/sso.yml` file so development use_sso is set to true. By default, it is set to false for development.
+```
+development:
+  use_sso: true
+```
 * Start SFAPI server if not started
 * Call SFAPI API from browser where user is logged into Accounts - `http://localhost:4004/api/v1/opportunities?os_accounts_id=1`

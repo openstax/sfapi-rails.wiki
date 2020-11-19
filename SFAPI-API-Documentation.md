@@ -81,3 +81,94 @@ opportunity_data = { opportunity: {
 | All schools - next page   | page=[number] | /api/vi/schools?page=2 |
 | School by name | ?name=[school name] | /api/vi/books?name=Rice University |
 | School by Salesforce id | None | /api/vi/schools/[salesforce id] |
+
+
+**Users**
+
+| API | Parameter | URL |
+| :-------------: | :----------: | :----------: |
+| Opportunity, Contact and Lead for user in SSO cookie | none | /api/v1/users |
+
+Sample Return Json
+```
+{
+    "opportunity": [
+        {
+        "id": 26,
+        "salesforce_id": "006U000000ZH4uAIAT",
+        "term_year": "2015 - 16 Spring",
+        "book_name": "Biology",
+        "contact_id": "003U000001hcCzuIAE",
+        "new": true,
+        "created_at": "2020-08-03T18:54:06.581Z",
+        "updated_at": "2020-09-08T14:00:39.431Z",
+        "close_date": "2016-01-05T00:00:00.000Z",
+        "stage_name": "Confirmed Adoption Won",
+        "update_type": "New Business",
+        "number_of_students": null,
+        "student_number_status": "Annualized",
+        "time_period": "Semester",
+        "class_start_date": "2016-01-05T00:00:00.000Z",
+        "school_id": "001U0000007gjDyIAI",
+        "book_id": "a0ZU0000008pytKMAQ",
+        "lead_source": null,
+        "salesforce_updated": true,
+        "os_accounts_id": null,
+        "name": "Biology - 2015 - 16 - Jennifer Example"
+        }
+    ],
+    "contact": [
+        {
+        "id": 11634,
+        "salesforce_id": "003U000001i3mWpIAI",
+        "name": "Bonnie Example",
+        "first_name": "Bonnie",
+        "last_name": "Example",
+        "email": "bexample@example.edu",
+        "email_alt": null,
+        "faculty_confirmed_date": null,
+        "faculty_verified": null,
+        "last_modified_at": "2020-02-05T03:04:36.000Z",
+        "school_id": "001U0000007gjOKIAY",
+        "school_type": "Technical/Community College (2)",
+        "send_faculty_verification_to": null,
+        "all_emails": "bexample@example.edu",
+        "confirmed_emails": null,
+        "adoption_status": "Not Adopter",
+        "created_at": "2020-09-15T21:09:39.997Z",
+        "updated_at": "2020-09-15T21:09:39.997Z",
+        "grant_tutor_access": false
+        }
+    ],
+    "lead": [
+        {
+        "id": 21255,
+        "first_name": "Bob",
+        "last_name": "Example",
+        "salutation": null,
+        "subject": "Biology;Macro Econ",
+        "school": "Rice University",
+        "phone": "555-5555",
+        "website": "http://www.ece.example.edu/boba",
+        "status": "Converted",
+        "email": "bob@example.edu",
+        "source": "OSC Faculty",
+        "newsletter": "true",
+        "newsletter_opt_in": "true",
+        "adoption_status": "Confirmed Adoption Won",
+        "num_students": 30,
+        "os_accounts_id": "1",
+        "accounts_uuid": null,
+        "application_source": "Accounts",
+        "role": "Faculty",
+        "who_chooses_books": null,
+        "verification_status": null,
+        "finalize_educator_signup": false,
+        "created_at": "2020-07-17T15:07:19.947Z",
+        "updated_at": "2020-07-17T15:07:19.947Z",
+        "salesforce_id": "00QR000000Gov6dMAB",
+        "name": null
+        }
+    ]
+}
+```

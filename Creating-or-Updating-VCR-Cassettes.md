@@ -11,3 +11,7 @@
 * Verify the cassette by running the same test without the prefix
   * Example: `bundle exec rspec spec/lib/push_opportunity_to_salesforce_spec.rb`
 * **Be sure to check that the sf_setup.yml file does not contain your Salesforce Credentials before uploading to Github**
+* When updating the cassettes, it might be necessary to modify the Salesforce Ids used in the mock data. The error "INSUFFICIENT_ACCESS_ON_CROSS_REFERENCE_ENTITY" most likely means the Ids are no longer in the Sandbox.
+  * Using psql delete the data in the tables with the ids, ```delete from [tablename];```
+  * Reload the table using the rake tasks [listed on the wiki](https://github.com/openstax/openstax-salesforce-api/wiki/Pull-Salesforce-data-using-Rake-task)
+  * Select new ids from the updated tables

@@ -1,4 +1,6 @@
-Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All can be queried by a Salesforce object id or by other parameters as detailed below.
+### Access using SSO Cookie
+
+Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All can be queried by a Salesforce object id or by other parameters as detailed below. The API looks for an SSO cookie to verify the user is logged in. This API should be used by a web UI.
 
 **Books**
 
@@ -172,3 +174,26 @@ Sample Return Json
     ]
 }
 ```
+
+### Accessing using a Token
+
+Backend applications can access the above APIs by requesting a token and sending the token as an authentication header with the API request.
+
+**Using A Token**
+
+* An application must be setup as an OAuth application. Any OS Accounts admin can login at ```[SFAPI domain]/login``` and add their application.
+* Once the application is setup for Oauth, the client id and client secret is used to get a token. Example using curl:
+```
+curl -X POST [SFAPI domain]/oauth/token \
+    -F grant_type=client_credentials \
+    -F client_id=client-id-goes-here \
+    -F client_secret=client-secret-goes-here
+```
+* The return should look like this:
+``` {"access_token":"token-is-here","token_type":"Bearer","expires_in":7200,"created_at":1611930060} ```
+* Any of the above APIs can then be called using the token. An example curl command:
+'''
+curl -H 'Authorization: Bearer token-goes-here' \
+    [SFAPI domain]/api/v1/books
+```
+* The return should be the json data requested

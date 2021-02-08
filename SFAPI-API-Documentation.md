@@ -2,7 +2,7 @@
 
 Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All can be queried by a Salesforce object id or by other parameters as detailed below. The API looks for an SSO cookie to verify the user is logged in. This API should be used by a web UI.
 
-**Books**
+## Books
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -11,7 +11,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | Book by name | ?name=[book name] | /api/v1/books?name=Chemistry |
 | Book by Salesforce id | None | /api/v1/books/[salesforce id] |
 
-**Campaign Members**
+## Campaign Members
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -19,7 +19,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | All campaign members - next page   | page=[number] | /api/v1/campaign_members?page=2 |
 | Campaign Member by Salesforce id | None | /api/v1/campaign_members/[salesforce id] |
 
-**Campaigns**
+## Campaigns
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -27,7 +27,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | All campaigns - next page   | page=[number] | /api/v1/campaigns?page=2 |
 | Campaign by Salesforce id | None | /api/v1/campaigns/[salesforce id] |
 
-**Contacts**
+## Contacts
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -36,7 +36,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | Contact by email | ?email=[email address] | /api/v1/contacts?email=bob@example.com |
 | Contact by Salesforce id | None | /api/v1/contacts/[salesforce id] |
 
-**Leads**
+## Leads
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -45,7 +45,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | Lead by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/leads?os_accounts_id=123456 |
 | Lead by Salesforce id | None | /api/v1/leads/[salesforce id] |
 
-**Opportunities**
+## Opportunities
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -75,7 +75,7 @@ opportunity_data = { opportunity: {
     }
 ```
 
-**Schools**
+## Schools
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
@@ -85,7 +85,17 @@ opportunity_data = { opportunity: {
 | School by Salesforce id | None | /api/v1/schools/[salesforce id] |
 
 
-**Users**
+## Mailing Lists
+
+| API | Parameter | URL |
+| :-------------: | :----------: | :----------: |
+| All public mailing lists, available for subscription | None | /api/v1/lists |
+| All lists currently subscribed to by the user (this might move to /users) | None | /api/v1/lists/[user salesforce id] |
+| Subscribe to a mailing list | None | /api/v1/lists/subscribe/[list id]/[user salesforce id] |
+| Unsubscribe from a mailing list | None | /api/v1/lists/unsubscribe/[list id]/[salesforce id] |
+
+
+## Users
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |

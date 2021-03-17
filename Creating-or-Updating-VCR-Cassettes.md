@@ -1,6 +1,6 @@
 ## General Info
 
-* VCR Cassettes are used to mock transactions for updating Salesforce
+* VCR Cassettes are used to mock transactions for updating Salesforce, Accounts or any outside application.
 * If you have a .env file setup for connecting to Salesforce, it will be used by VCR. Nothing extra is needed.
 
 ## Creating or Updating a cassette

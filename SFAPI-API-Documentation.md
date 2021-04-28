@@ -8,7 +8,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | :-------------: | :----------: | :----------: |
 | All books 20 to a page|  None | /api/v1/books |
 | All books - next page   | page=[number] | /api/v1/books?page=2 |
-| Book by name | ?name=[book name] | /api/v1/books?name=Chemistry |
+| Book by name | ?name=[book name] | /api/v1/books/search?name=Chemistry |
 | Book by Salesforce id | None | /api/v1/books/[salesforce id] |
 
 ## Campaign Members
@@ -33,7 +33,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | :-------------: | :----------: | :----------: |
 | All contacts 20 to a page|  None | /api/v1/contacts |
 | All contacts - next page   | page=[number] | /api/v1/contacts?page=2 |
-| Contact by email | ?email=[email address] | /api/v1/contacts?email=bob@example.com |
+| Contact by email | ?email=[email address] | /api/v1/contacts/search?email=bob@example.com |
 | Contact by Salesforce id | None | /api/v1/contacts/[salesforce id] |
 
 ## Leads
@@ -42,8 +42,16 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | :-------------: | :----------: | :----------: |
 | All leads 20 to a page|  None | /api/vi/leads |
 | All leads - next page   | page=[number] | /api/v1/leads?page=2 |
-| Lead by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/leads?os_accounts_id=123456 |
+| Lead by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/leads/search?os_accounts_id=123456 |
 | Lead by Salesforce id | None | /api/v1/leads/[salesforce id] |
+
+## Lists
+
+| API | Parameter | URL |
+| :-------------: | :----------: | :----------: |
+| All public Pardot lists|  None | /api/vi/lists |
+| Subscribe to a list | None | /api/v1/lists//[list id]/subscribe |
+| Unsubscribe to a list | None | /api/v1/lists//[list id]/unsubscribe |
 
 ## Opportunities
 
@@ -51,7 +59,7 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | :-------------: | :----------: | :----------: |
 | All opportunities 20 to a page|  None | /api/v1/opportunities |
 | All opportunities - next page   | page=[number] | /api/v1/opportunities?page=2 |
-| Opportunity by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/opportunities?os_accounts_id=123456 |
+| Opportunity by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/opportunities/search?os_accounts_id=123456 |
 | Opportunity by Salesforce id | None | /api/v1/opportunities/[salesforce id] |
 | Create Opportunity | json with Opportunity data | Post /api/v1/opportunities/ |
 | Update Opportunity | json with Opportunity data | Put/Patch /api/v1/opportunities/ |
@@ -81,7 +89,7 @@ opportunity_data = { opportunity: {
 | :-------------: | :----------: | :----------: |
 | All schools 20 to a page|  None | /api/v1/schools |
 | All schools - next page   | page=[number] | /api/v1/schools?page=2 |
-| School by name | ?name=[school name] | /api/v1/books?name=Rice University |
+| School by name | ?name=[school name] | /api/v1/books/search?name=Rice University |
 | School by Salesforce id | None | /api/v1/schools/[salesforce id] |
 
 

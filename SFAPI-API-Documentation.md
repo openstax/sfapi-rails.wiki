@@ -45,14 +45,6 @@ Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All 
 | Lead by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/leads/search?os_accounts_id=123456 |
 | Lead by Salesforce id | None | /api/v1/leads/[salesforce id] |
 
-## Lists
-
-| API | Parameter | URL |
-| :-------------: | :----------: | :----------: |
-| All public Pardot lists|  None | /api/vi/lists |
-| Subscribe to a list | None | /api/v1/lists//[list id]/subscribe |
-| Unsubscribe to a list | None | /api/v1/lists//[list id]/unsubscribe |
-
 ## Opportunities
 
 | API | Parameter | URL |
@@ -98,7 +90,6 @@ opportunity_data = { opportunity: {
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
 | All public mailing lists, available for subscription | None | /api/v1/lists |
-| All lists currently subscribed to by the user (this might move to /users) | None | /api/v1/lists/[user salesforce id] |
 | Subscribe to a mailing list | None | /api/v1/lists/subscribe/[list id]/[user salesforce id] |
 | Unsubscribe from a mailing list | None | /api/v1/lists/unsubscribe/[list id]/[salesforce id] |
 
@@ -107,7 +98,7 @@ opportunity_data = { opportunity: {
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
-| Opportunity, Contact and Lead for user in SSO cookie | none | /api/v1/users |
+| Opportunity, Contact, Lead and subscription for user in SSO cookie | none | /api/v1/users |
 
 Sample Return Json
 ```
@@ -189,7 +180,8 @@ Sample Return Json
         "salesforce_id": "00QR000000Gov6dMAB",
         "name": null
         }
-    ]
+    ],
+    "subscriptions:	[]
 }
 ```
 

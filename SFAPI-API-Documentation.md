@@ -90,15 +90,15 @@ opportunity_data = { opportunity: {
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
 | All public mailing lists, available for subscription | None | /api/v1/lists |
-| Subscribe to a mailing list | None | /api/v1/lists/subscribe/[list id]/[user salesforce id] |
-| Unsubscribe from a mailing list | None | /api/v1/lists/unsubscribe/[list id]/[salesforce id] |
+| Subscribe to a mailing list | None | /api/v1/lists/[list id]/subscribe/ |
+| Unsubscribe from a mailing list | None | /api/v1/lists/[list id]/unsubscribe/ |
 
 
 ## Users
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
-| Opportunity, Contact, Lead and subscription for user in SSO cookie | none | /api/v1/users |
+| Opportunities, Contact, Schools, Leads and Subscriptions for user in SSO cookie | none | /api/v1/users |
 
 Sample Return Json
 ```
@@ -151,6 +151,7 @@ Sample Return Json
         "grant_tutor_access": false
         }
     ],
+    "schools": []
     "lead": [
         {
         "id": 21255,

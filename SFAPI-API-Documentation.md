@@ -2,57 +2,18 @@
 
 Openstax Salesforce API (SFAPI) has APIs for individual Salesforce Objects. All can be queried by a Salesforce object id or by other parameters as detailed below. The API looks for an SSO cookie to verify the user is logged in. This API should be used by a web UI.
 
-## Books
-
-| API | Parameter | URL |
-| :-------------: | :----------: | :----------: |
-| All books 20 to a page|  None | /api/v1/books |
-| All books - next page   | page=[number] | /api/v1/books?page=2 |
-| Book by name | ?name=[book name] | /api/v1/books/search?name=Chemistry |
-| Book by Salesforce id | None | /api/v1/books/[salesforce id] |
-
-## Campaign Members
-
-| API | Parameter | URL |
-| :-------------: | :----------: | :----------: |
-| All campaign members 20 to a page|  None | /api/v1/campaign_members |
-| All campaign members - next page   | page=[number] | /api/v1/campaign_members?page=2 |
-| Campaign Member by Salesforce id | None | /api/v1/campaign_members/[salesforce id] |
-
-## Campaigns
-
-| API | Parameter | URL |
-| :-------------: | :----------: | :----------: |
-| All campaigns 20 to a page|  None | /api/v1/campaigns |
-| All campaigns - next page   | page=[number] | /api/v1/campaigns?page=2 |
-| Campaign by Salesforce id | None | /api/v1/campaigns/[salesforce id] |
 
 ## Contacts
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
-| All contacts 20 to a page|  None | /api/v1/contacts |
-| All contacts - next page   | page=[number] | /api/v1/contacts?page=2 |
-| Contact by email | ?email=[email address] | /api/v1/contacts/search?email=bob@example.com |
-| Contact by Salesforce id | None | /api/v1/contacts/[salesforce id] |
-
-## Leads
-
-| API | Parameter | URL |
-| :-------------: | :----------: | :----------: |
-| All leads 20 to a page|  None | /api/vi/leads |
-| All leads - next page   | page=[number] | /api/v1/leads?page=2 |
-| Lead by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/leads/search?os_accounts_id=123456 |
-| Lead by Salesforce id | None | /api/v1/leads/[salesforce id] |
+| Contact add school | ?contact_id=[contact id]&school_id=[school id] | /api/v1/contacts/add_school/?contact_id=0034C000BOGUS&school_id=0014C00000JUNK" |
+| Contact remove school | ?contact_id=[contact id]&school_id=[school id] | /api/v1/contacts/remove_school/?contact_id=0034C000BOGUS&school_id=0014C00000JUNK" |
 
 ## Opportunities
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
-| All opportunities 20 to a page|  None | /api/v1/opportunities |
-| All opportunities - next page   | page=[number] | /api/v1/opportunities?page=2 |
-| Opportunity by os_accounts_id | ?os_accounts_id=[OS Account id] | /api/v1/opportunities/search?os_accounts_id=123456 |
-| Opportunity by Salesforce id | None | /api/v1/opportunities/[salesforce id] |
 | Create Opportunity | json with Opportunity data | Post /api/v1/opportunities/ |
 | Update Opportunity | json with Opportunity data | Put/Patch /api/v1/opportunities/ |
 
@@ -79,9 +40,7 @@ opportunity_data = { opportunity: {
 
 | API | Parameter | URL |
 | :-------------: | :----------: | :----------: |
-| All schools 20 to a page|  None | /api/v1/schools |
-| All schools - next page   | page=[number] | /api/v1/schools?page=2 |
-| School by name | ?name=[school name] | /api/v1/books/search?name=Rice University |
+| School by name | ?name=[school name] | /api/v1/schools/search?name=Rice University |
 | School by Salesforce id | None | /api/v1/schools/[salesforce id] |
 
 
